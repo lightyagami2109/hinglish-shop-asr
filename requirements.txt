@@ -1,0 +1,11 @@
+# Pinned versions for macOS (Apple Silicon), Python 3.9–3.12
+torch>=2.2
+transformers==4.46.3
+peft==0.13.2
+datasets==3.6.0        # 3.x still supports FLEURS's loading script (4.x dropped it)
+jiwer>=3.0             # WER / CER
+librosa>=0.10          # audio resampling
+soundfile>=0.12        # reading / writing .wav
+sounddevice>=0.4       # recording your own queries from the mic
+pandas>=2.0
+matplotlib>=3.7
