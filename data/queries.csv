@@ -1,0 +1,41 @@
+id,say_this,text,price,keywords
+q01,Mujhe 2000 ke under black sneakers dikhao,मुझे 2000 के अंडर ब्लैक स्नीकर्स दिखाओ,2000,sneakers/स्नीकर्स|black/ब्लैक
+q02,Nike ke running shoes 5000 tak,नाइकी के रनिंग शूज़ 5000 तक,5000,nike/नाइकी|running/रनिंग|shoes/शूज़/शूज
+q03,Ladies kurti 800 rupaye se kam,लेडीज़ कुर्ती 800 रुपये से कम,800,kurti/कुर्ती|ladies/लेडीज़/लेडीज
+q04,Samsung ka phone 15000 ke andar batao,सैमसंग का फ़ोन 15000 के अंदर बताओ,15000,samsung/सैमसंग|phone/फ़ोन/फोन
+q05,Blue jeans size 32 dikhao,ब्लू जींस साइज़ 32 दिखाओ,,jeans/जींस|blue/ब्लू
+q06,Wireless earbuds 1500 ke andar,वायरलेस ईयरबड्स 1500 के अंदर,1500,earbuds/ईयरबड्स|wireless/वायरलेस
+q07,Bachon ke liye school bag chahiye,बच्चों के लिए स्कूल बैग चाहिए,,school/स्कूल|bag/बैग
+q08,Cotton bedsheet double bed 1200 tak,कॉटन बेडशीट डबल बेड 1200 तक,1200,bedsheet/बेडशीट|cotton/कॉटन
+q09,Red saree wedding ke liye,रेड साड़ी वेडिंग के लिए,,saree/साड़ी/साडी|red/रेड
+q10,Laptop bag 1000 rupaye ke neeche,लैपटॉप बैग 1000 रुपये के नीचे,1000,laptop/लैपटॉप|bag/बैग
+q11,Puma ki t-shirt medium size,प्यूमा की टी शर्ट मीडियम साइज़,,puma/प्यूमा|shirt/शर्ट
+q12,Mixer grinder 3000 tak ka,मिक्सर ग्राइंडर 3000 तक का,3000,mixer/मिक्सर|grinder/ग्राइंडर
+q13,Gold earrings sasti wali dikhao,गोल्ड ईयररिंग्स सस्ती वाली दिखाओ,,earrings/ईयररिंग्स|gold/गोल्ड
+q14,Men's watch 2500 ke andar,मेंस वॉच 2500 के अंदर,2500,watch/वॉच
+q15,Smart watch 4000 tak,स्मार्ट वॉच 4000 तक,4000,smart/स्मार्ट|watch/वॉच
+q16,Water bottle steel wali,वॉटर बॉटल स्टील वाली,,bottle/बॉटल|steel/स्टील
+q17,Adidas ke slippers 1500 tak,एडिडास के स्लिपर्स 1500 तक,1500,adidas/एडिडास|slippers/स्लिपर्स
+q18,White shirt formal 900 ke andar,व्हाइट शर्ट फॉर्मल 900 के अंदर,900,shirt/शर्ट|white/व्हाइट|formal/फॉर्मल
+q19,Gaming mouse 700 rupaye tak,गेमिंग माउस 700 रुपये तक,700,mouse/माउस|gaming/गेमिंग
+q20,Pressure cooker 5 litre ka,प्रेशर कुकर 5 लीटर का,,cooker/कुकर|pressure/प्रेशर
+q21,Lipstick matte wali 500 se kam,लिपस्टिक मैट वाली 500 से कम,500,lipstick/लिपस्टिक|matte/मैट
+q22,Bluetooth speaker 2000 ke andar dikhao,ब्लूटूथ स्पीकर 2000 के अंदर दिखाओ,2000,speaker/स्पीकर|bluetooth/ब्लूटूथ
+q23,Winter jacket ladkon ke liye,विंटर जैकेट लड़कों के लिए,,jacket/जैकेट|winter/विंटर
+q24,Yoga mat 600 tak,योगा मैट 600 तक,600,yoga/योगा/योग|mat/मैट
+q25,Phone cover iPhone 15 ka,फ़ोन कवर आईफ़ोन 15 का,,cover/कवर|iphone/आईफ़ोन/आईफोन
+q26,Sunglasses 1000 ke neeche,सनग्लासेस 1000 के नीचे,1000,sunglasses/सनग्लासेस
+q27,Office chair 6000 tak ki,ऑफिस चेयर 6000 तक की,6000,chair/चेयर|office/ऑफिस
+q28,Basmati chawal 5 kilo,बासमती चावल 5 किलो,,basmati/बासमती|chawal/चावल
+q29,Hair dryer 1200 ke andar,हेयर ड्रायर 1200 के अंदर,1200,dryer/ड्रायर|hair/हेयर
+q30,Kids toys 500 rupaye tak,किड्स टॉयज़ 500 रुपये तक,500,toys/टॉयज़/टॉयज|kids/किड्स
+q31,Power bank 20000 mAh wala,पावर बैंक 20000 एमएएच वाला,,power/पावर|bank/बैंक
+q32,Green dupatta silk ka,ग्रीन दुपट्टा सिल्क का,,dupatta/दुपट्टा|green/ग्रीन|silk/सिल्क
+q33,Tata salt aur Aashirvaad atta,टाटा सॉल्ट और आशीर्वाद आटा,,tata/टाटा|atta/आटा|aashirvaad/आशीर्वाद
+q34,Trimmer Philips ka 2000 tak,ट्रिमर फिलिप्स का 2000 तक,2000,trimmer/ट्रिमर|philips/फिलिप्स
+q35,Sports shoes Bata ke,स्पोर्ट्स शूज़ बाटा के,,bata/बाटा|shoes/शूज़/शूज|sports/स्पोर्ट्स
+q36,Handbag brown leather 3500 tak,हैंडबैग ब्राउन लेदर 3500 तक,3500,handbag/हैंडबैग|leather/लेदर|brown/ब्राउन
+q37,Study table 4500 ke andar,स्टडी टेबल 4500 के अंदर,4500,table/टेबल|study/स्टडी
+q38,Face wash oily skin ke liye,फेस वॉश ऑयली स्किन के लिए,,face/फेस|wash/वॉश|skin/स्किन
+q39,Keyboard aur mouse combo 1500 tak,कीबोर्ड और माउस कॉम्बो 1500 तक,1500,keyboard/कीबोर्ड|mouse/माउस|combo/कॉम्बो
+q40,Black hoodie XL size 1800 ke andar,ब्लैक हुडी एक्सएल साइज़ 1800 के अंदर,1800,hoodie/हुडी|black/ब्लैक
